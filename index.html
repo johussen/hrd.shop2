@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HRD.SHOP - الموقع الكامل</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Tajawal',sans-serif;}
+body{background-color:#f0f4f8;color:#222;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+button{cursor:pointer;}
+
+/* ================= NAVBAR ================= */
+.navbar{background-color:#0a1f44;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;position:sticky;top:0;z-index:1000;}
+.navbar .logo{font-size:1.8em;font-weight:bold;}
+.navbar .logo span{color:#1e90ff;}
+.navbar nav ul{display:flex;gap:20px;}
+.navbar nav ul li a{color:white;padding:5px 10px;transition:0.3s;}
+.navbar nav ul li a:hover{background-color:#1e90ff;border-radius:5px;}
+.lang-switch{background-color:#1e90ff;padding:5px 10px;border-radius:5px;cursor:pointer;user-select:none;}
+
+/* ================= BUTTONS ================= */
+.btn{padding:10px 15px;background-color:#1e90ff;color:white;border:none;border-radius:8px;transition:0.3s;}
+.btn:hover{background-color:#0d6efd;}
+
+/* ================= HERO ================= */
+.hero{background-color:#0a1f44;color:white;text-align:center;padding:100px 20px;}
+.hero h1{font-size:3em;margin-bottom:20px;}
+.hero p{font-size:1.2em;margin-bottom:30px;}
+
+/* ================= PRODUCTS ================= */
+.products-page{padding:60px 20px;max-width:1200px;margin:auto;background:white;border-radius:15px;box-shadow:0 4px 20px rgba(0,0,0,0.1);margin-bottom:40px;}
+.products-page h2{text-align:center;margin-bottom:30px;}
+.product-list{display:flex;flex-wrap:wrap;gap:30px;justify-content:center;}
+.product-card{background:white;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.1);overflow:hidden;text-align:center;width:220px;transition:0.3s;}
+.product-card:hover{transform:translateY(-5px);}
+.product-card img{width:100%;height:250px;object-fit:cover;}
+.product-card h3{margin:15px 0 10px;}
+.product-card .btn{margin:5px;}
+
+/* ================= FOOTER ================= */
+footer{text-align:center;padding:20px;background-color:#0a1f44;color:white;}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){.product-list{justify-content:center;}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">HRD.<span>SHOP</span></div>
+  <nav>
+    <ul>
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#about">من نحن</a></li>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+  </nav>
+  <div class="lang-switch" onclick="toggleLanguage()">EN</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>مرحبًا بك في HRD.SHOP</h1>
+<p>أفضل موقع لشحن الألعاب الأصلية بسرعة وأمان</p>
+<a href="#products" class="btn">تصفح المنتجات</a>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products-page">
+<h2>منتجاتنا</h2>
+<div class="product-list" id="product-list">
+
+<div class="product-card">
+  <img src="images/FORT.jpg" alt="FORTNITE">
+  <h3>FORTNITE</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/BROOOLLL.jpg" alt="BRAWL STARS">
+  <h3>BRAWL STARS</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/download.jpg" alt="PUBG">
+  <h3>PUBG</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/FREEFIER.jpg" alt="FREEFIER">
+  <h3>FREEFIER</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/netflx.jpg" alt="NETFLIX">
+  <h3>NETFLIX</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/snap.png" alt="SNAPCHAT PLUS">
+  <h3>SNAPCHAT PLUS</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/sha.jpg" alt="SHAHID">
+  <h3>SHAHID</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/ps4.png" alt="PLAYSTATION STORE">
+  <h3>PLAYSTATION STORE</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/CLASH ROYALE.jpg" alt="CLASH ROYALE">
+  <h3>CLASH ROYALE</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+<div class="product-card">
+  <img src="images/GTA 5.jpg" alt="GTA 5">
+  <h3>GTA 5</h3>
+  <button class="btn add-cart">للمزيد عن المعلومات </button>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="products-page">
+<h2>من نحن</h2>
+<h3>متجر مختص في شحن العاب الإلكترونيه ونقدم الأمان و السرعه في الرد جميع ما تحتاج متوفر لدينا .</h3>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="products-page">
+<h3>تواصل معنا</h3>
+<h5>البريد الإلكتروني: hussenjo355@gmail.com </h5>
+
+<link rel="stylesheet" href="https://www.instagram.com/hrd.shop1?igsh=MTc0ZG04eDJjNXVzYQ==">
+<p>تابعنا على إنستغرام:</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2025 HRD.SHOP - جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+// رابط إنستغرام الخاص بك 👇
+const instaLink = "https://www.instagram.com/hrd.shop1?igsh=MTc0ZG04eDJjNXVzYQ=="; 
+
+// لما يضغط على "أضف للسلة" يفتح إنستغرام مباشرة
+document.querySelectorAll('.add-cart').forEach(btn => {
+  btn.addEventListener('click', () => {
+    window.location.href = instaLink; // يفتح مباشرة حسابك
+  });
+});
+
+// تبديل اللغة (رمزي فقط)
+let currentLang='ar';
+function toggleLanguage(){
+  currentLang=currentLang==='ar'?'en':'ar';
+  document.querySelector('.lang-switch').textContent=currentLang==='ar'?'EN':'AR';
+}
+</script>
+
+</body>
+</html>
